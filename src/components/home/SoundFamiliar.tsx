@@ -21,8 +21,8 @@ export default function SoundFamiliar() {
         <Reveal className="relative order-2 lg:order-1">
           <div className="group relative aspect-[4/3] overflow-hidden rounded-[3rem] rounded-tl-[7rem] shadow-float">
             <Image
-              src={images.parentChildHome.src}
-              alt={images.parentChildHome.alt}
+              src={images.familyGenerations.src}
+              alt={images.familyGenerations.alt}
               fill
               sizes="(min-width: 1024px) 45vw, 100vw"
               className="object-cover transition-transform duration-[1.2s] group-hover:scale-105"

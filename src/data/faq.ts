@@ -4,17 +4,17 @@ export const faqs: FAQ[] = [
   {
     question: "What is The Merry Battles Method?",
     answer:
-      "The Merry Battles Method offers practical guidance, accountability, and encouragement for individuals, parents, and couples who want meaningful, lasting change — in their homes, their relationships, and their personal lives.",
+      "The Merry Battles Method offers practical guidance, accountability, and encouragement for individuals and parents who want meaningful, lasting change — at home, in their personal lives, and through life's transitions.",
   },
   {
     question: "What services do you offer?",
     answer:
-      "There are three main areas of support: Parenting to Peace, Relationship Growth, and Substance Use & Sobriety Coaching. You can read about each one on the Services page.",
+      "There are three main areas of support: Parenting to Peace, Personal Growth & Life Transitions, and Substance Use & Sobriety Coaching. You can read about each one on the Services page.",
   },
   {
     question: "Who can benefit from your coaching?",
     answer:
-      "Adults, parents, couples, and individuals who want practical tools, encouragement, and accountability as they work toward personal growth, healthier relationships, calmer homes, or a sober lifestyle.",
+      "Adults, parents, and individuals who want practical tools, encouragement, and accountability as they work toward personal growth, calmer homes, life transitions, or a sober lifestyle.",
   },
   {
     question: "How can parenting coaching help?",
@@ -22,9 +22,9 @@ export const faqs: FAQ[] = [
       "Parenting to Peace focuses on creating calmer home environments, strengthening parent-child relationships, building communication skills, and offering practical everyday guidance you can actually use.",
   },
   {
-    question: "What does relationship growth coaching focus on?",
+    question: "What does Personal Growth & Life Transitions coaching focus on?",
     answer:
-      "It focuses on healthier communication, understanding personal boundaries, building stronger connections, and navigating relationship challenges with more clarity and confidence.",
+      "It focuses on navigating major life changes, building confidence and self-awareness, setting healthy boundaries, developing healthier habits, and creating a clear plan for moving forward.",
   },
   {
     question: "What does sobriety coaching involve?",
@@ -54,7 +54,7 @@ export const faqs: FAQ[] = [
   {
     question: "How much do your services cost?",
     answer:
-      "Coaching sessions are $75 per session. To get started, schedule an introductory call by phone, email, or through the Contact page.",
+      "Coaching sessions are $100 per session. To get started, schedule an introductory call by phone, email, or through the Contact page.",
   },
   {
     question: "How can I contact you?",

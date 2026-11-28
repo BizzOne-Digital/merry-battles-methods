@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/utils";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Schedule an introductory call with Merry Battles by phone, email, or message to start parenting, relationship, or sobriety coaching.",
+    "Schedule an introductory call with Merry Battles by phone, email, or message to start parenting, personal growth, or sobriety coaching.",
   path: "/contact",
   image: images.contactHero.src,
 });

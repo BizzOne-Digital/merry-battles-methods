@@ -16,7 +16,7 @@ export const metadata = {
   ...pageMetadata({
     title: "Parenting, Relationship & Sobriety Coaching",
     description:
-      "Parenting, relationship, and sobriety coaching with Merry Battles — a clinical social worker and Certified Advanced Alcohol and Drug Counselor with 20+ years of experience.",
+      "Parenting, personal growth, and sobriety coaching with Merry Battles — a clinical social worker and Certified Advanced Alcohol and Drug Counselor with 20+ years of experience.",
     path: "/",
     image: images.hero.src,
   }),

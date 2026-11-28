@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { BadgeCheck } from "lucide-react";
-import { images, site } from "@/data/site";
+import { founder, images, site } from "@/data/site";
 import Button from "@/components/ui/Button";
 import { Butterfly, Sprig } from "@/components/ui/BotanicalDecoration";
 
@@ -48,16 +48,21 @@ export default function Hero() {
             <Button href="/contact">Schedule an Introductory Call</Button>
             <Button href="#meet-merry" variant="outline">Meet Merry</Button>
           </div>
-          <ul className="mt-8 flex animate-fade-up flex-wrap gap-2 [animation-delay:700ms]">
-            {["Clinical Social Worker", "Certified Advanced Alcohol & Drug Counselor", "20+ Years of Experience"].map((c) => (
-              <li
-                key={c}
-                className="flex items-center gap-1.5 rounded-full bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-plum shadow-soft backdrop-blur sm:text-sm"
-              >
-                <BadgeCheck aria-hidden className="size-4 text-olive" /> {c}
-              </li>
-            ))}
-          </ul>
+          <a
+            href="#meet-merry"
+            className="group mt-9 flex max-w-md animate-fade-up items-center gap-4 rounded-full bg-white/85 p-2 pr-6 shadow-float ring-1 ring-plum/5 backdrop-blur transition hover:-translate-y-0.5 hover:bg-white [animation-delay:700ms]"
+          >
+            <span className="relative size-16 shrink-0 overflow-hidden rounded-full ring-4 ring-lavender sm:size-[4.5rem]">
+              <Image src={founder.photo ?? "/images/logo.png"} alt="" fill sizes="72px" className="object-cover" />
+            </span>
+            <span className="min-w-0">
+              <span className="block font-serif text-xl font-semibold leading-tight text-plum">Merry Battles, Founder</span>
+              <span className="mt-0.5 flex items-center gap-1.5 text-[13px] text-charcoal/70">
+                <BadgeCheck aria-hidden className="size-4 shrink-0 text-olive" />
+                Clinical Social Worker · CAADC · 20+ years
+              </span>
+            </span>
+          </a>
         </div>
       </div>
     </section>

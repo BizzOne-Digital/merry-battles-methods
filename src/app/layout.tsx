@@ -22,7 +22,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Parenting, Relationship & Sobriety Coaching`,
+    default: `${site.name} | Parenting, Personal Growth & Sobriety Coaching`,
     template: `%s | ${site.name}`,
   },
   description: site.description,

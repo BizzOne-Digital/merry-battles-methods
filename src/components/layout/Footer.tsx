@@ -20,7 +20,7 @@ export default function Footer() {
             <span className="font-serif text-2xl font-semibold text-white">{site.name}</span>
           </Link>
           <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/70">
-            Practical guidance, accountability, and encouragement for individuals, parents, and couples seeking
+            Practical guidance, accountability, and encouragement for individuals and parents seeking
             meaningful, lasting change.
           </p>
         </div>

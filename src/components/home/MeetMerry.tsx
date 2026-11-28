@@ -15,11 +15,11 @@ export function FounderCard() {
       <div className="relative overflow-hidden rounded-[3rem] rounded-br-[7rem] bg-gradient-to-br from-plum via-purple to-plum p-10 text-center text-white shadow-float sm:p-12">
         <LeafBranch className="absolute -left-10 bottom-0 h-72 w-48 text-lavender opacity-20" />
         <Butterfly className="absolute right-8 top-8 size-12 animate-flutter text-lavender opacity-60" />
-        <div className="relative mx-auto aspect-square w-48 overflow-hidden rounded-full border-[6px] border-white/20 bg-cream shadow-float sm:w-56">
+        <div className="relative mx-auto aspect-square w-56 overflow-hidden rounded-full border-[6px] border-white/30 bg-cream shadow-float sm:w-64">
           {founder.photo ? (
-            <Image src={founder.photo} alt={`Portrait of ${founder.name}`} fill sizes="224px" className="object-cover" />
+            <Image src={founder.photo} alt={`Portrait of ${founder.name}`} fill sizes="256px" className="object-cover" />
           ) : (
-            <Image src="/images/logo.png" alt="" fill sizes="224px" className="object-contain p-2" />
+            <Image src="/images/logo.png" alt="" fill sizes="256px" className="object-contain p-2" />
           )}
         </div>
         <p className="relative mt-8 font-serif text-4xl font-semibold">{founder.name}</p>

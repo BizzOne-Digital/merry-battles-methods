@@ -1,4 +1,4 @@
-import { HeartHandshake, Sprout, User, Users } from "lucide-react";
+import { Home, Sprout, User, Users } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
 
@@ -14,9 +14,9 @@ const audiences = [
     text: "For moms and dads who want calmer homes, clearer communication, and closer connections with their children.",
   },
   {
-    icon: HeartHandshake,
-    title: "Couples",
-    text: "For partners who want to communicate better, understand each other, and strengthen their relationship.",
+    icon: Home,
+    title: "Families",
+    text: "For families of every shape, size, and background who want more peace, understanding, and connection at home.",
   },
   {
     icon: Sprout,

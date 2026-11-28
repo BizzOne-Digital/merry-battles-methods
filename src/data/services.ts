@@ -1,4 +1,4 @@
-export type ServiceIcon = "parenting" | "relationship" | "sobriety";
+export type ServiceIcon = "parenting" | "growth" | "sobriety";
 
 export type Service = {
   slug: string;
@@ -29,25 +29,25 @@ export const services: Service[] = [
       "Encouraging positive parenting approaches",
       "Practical everyday guidance",
     ],
-    image: { src: "/images/parenting.webp", alt: "Mother hugging her daughter in a lavender meadow at sunset" },
+    image: { src: "/images/parenting.webp", alt: "Father lifting his smiling toddler on his shoulders at the beach while mom laughs" },
   },
   {
-    slug: "relationship-growth",
-    title: "Relationship Growth",
-    icon: "relationship",
-    short: "Helping individuals develop healthier communication, boundaries, and relationships.",
+    slug: "personal-growth-life-transitions",
+    title: "Personal Growth & Life Transitions",
+    icon: "growth",
+    short: "Helping individuals navigate change, build confidence, and move forward with clarity.",
     overview:
-      "Guidance for building healthier communication, clearer boundaries, and stronger, more fulfilling connections.",
+      "Support for life's turning points — building confidence, healthier habits, and a clearer sense of direction.",
     intro:
-      "Healthy relationships begin with understanding — of ourselves and of the people we care about. Relationship Growth helps individuals and couples strengthen communication, set healthy boundaries, and navigate challenges with more confidence.",
+      "Life is full of transitions — a new season of parenting, a career change, a loss, or simply the feeling that it's time for something to change. Personal Growth & Life Transitions offers practical guidance and encouragement to help you understand where you are, decide where you want to go, and take steady steps forward.",
     highlights: [
-      "Healthier communication",
-      "Understanding personal boundaries",
-      "Building stronger connections",
-      "Navigating relationship challenges",
-      "Personal and interpersonal growth",
+      "Navigating major life changes",
+      "Building confidence and self-awareness",
+      "Setting healthy personal boundaries",
+      "Developing healthier habits",
+      "Creating a clear plan for moving forward",
     ],
-    image: { src: "/images/relationships.webp", alt: "Woman and man talking calmly together in a garden" },
+    image: { src: "/images/personal-growth.webp", alt: "Smiling woman with glasses standing outdoors among green trees" },
   },
   {
     slug: "sobriety-coaching",

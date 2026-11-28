@@ -1,8 +1,8 @@
-import { HeartHandshake, Sprout, Users } from "lucide-react";
+import { Compass, Sprout, Users } from "lucide-react";
 import type { ServiceIcon as IconName } from "@/data/services";
 import { cn } from "@/lib/utils";
 
-const map = { parenting: Users, relationship: HeartHandshake, sobriety: Sprout } as const;
+const map = { parenting: Users, growth: Compass, sobriety: Sprout } as const;
 
 export default function ServiceIcon({ name, className }: { name: IconName; className?: string }) {
   const Icon = map[name];

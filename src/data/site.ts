@@ -5,14 +5,14 @@
 export const site = {
   name: "The Merry Battles Method",
   shortName: "Merry Battles Method",
-  tagline: "Find Your Peace. Strengthen Your Relationships. Reclaim Your Life.",
+  tagline: "Real-Life Challenges. Practical Guidance. Meaningful Change.",
   heroTagline: "Real-Life Challenges. Practical Guidance. Meaningful Change.",
   description:
     "The Merry Battles Method helps individuals and parents navigate life's challenges, develop healthier habits, and move forward with greater confidence, clarity, and peace.",
   email: "merry_battles@yahoo.com",
   phoneDisplay: "(269) 491-4935",
   phoneHref: "tel:+12694914935",
-  pricing: "$75 per session",
+  pricing: "$100 per session",
   /**
    * Set NEXT_PUBLIC_SITE_URL once the real domain is live.
    * Canonical URLs and the sitemap use this value.
@@ -25,7 +25,7 @@ export const site = {
 export const founder = {
   name: "Merry Battles",
   /** Add a headshot path (e.g. "/images/merry.webp") to show a photo instead of the logo card. */
-  photo: null as string | null,
+  photo: "/images/merry-battles.webp" as string | null,
   credentials: [
     "Clinical Social Worker",
     "Certified Advanced Alcohol & Drug Counselor",
@@ -50,10 +50,10 @@ export const founder = {
  */
 export const pricing = {
   session: {
-    price: "$75" as string | null,
+    price: "$100" as string | null,
     unit: "per session",
     title: "Coaching Session",
-    description: "One-on-one coaching for parenting, relationship growth, or sobriety support.",
+    description: "One-on-one coaching for parenting, personal growth, or sobriety support.",
     features: [
       "Practical tools you can use right away",
       "Encouragement and accountability",
@@ -70,7 +70,7 @@ export const pricing = {
 
 export const navigation = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
+  { label: "Meet Merry", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
@@ -90,10 +90,11 @@ export const images = {
   aboutSupport: { src: "/images/about-support.webp", alt: "Mother and daughter smiling at each other at home" },
   servicesHero: { src: "/images/services.webp", alt: "Woman relaxing in a bright, calm room with tea and lavender" },
   faqHero: { src: "/images/faq.webp", alt: "Woman writing in a journal while sitting in a flower meadow" },
-  contactHero: { src: "/images/contact.webp", alt: "Two people having a warm conversation in a lavender meadow" },
+  contactHero: { src: "/images/woodland-path.webp", alt: "Sunlit woodland path lined with lavender" },
   // Extra images available for future use:
   coachingSession: { src: "/images/coaching-session.webp", alt: "Supportive conversation in a bright, comfortable living room" },
   parentChildHome: { src: "/images/parent-child-home.webp", alt: "Mother and daughter sharing a happy moment on the sofa" },
+  familyGenerations: { src: "/images/family-generations.webp", alt: "Multi-generational family playing with their dog in a sunny backyard" },
   reflectiveWalk: { src: "/images/reflective-walk.webp", alt: "Man walking along a hillside trail toward the sunset" },
   woodlandPath: { src: "/images/woodland-path.webp", alt: "Sunlit woodland path lined with lavender" },
 } as const;

@@ -8,12 +8,15 @@ export default function PageHero({
   highlight,
   description,
   image,
+  portrait = false,
 }: {
   eyebrow: string;
   title: string;
   highlight?: string;
   description: string;
   image: { src: string; alt: string };
+  /** Show the image as a large circular portrait (used for the founder photo). */
+  portrait?: boolean;
 }) {
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-b from-blush via-cream to-cream pb-20 pt-32 sm:pt-40 lg:pb-28">
@@ -34,7 +37,13 @@ export default function PageHero({
         </div>
 
         <div className="relative animate-fade-up [animation-delay:150ms]">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] rounded-tl-[6rem] shadow-float">
+          <div
+            className={
+              portrait
+                ? "relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-full border-[10px] border-white shadow-float ring-8 ring-lavender"
+                : "relative aspect-[4/3] overflow-hidden rounded-[2.5rem] rounded-tl-[6rem] shadow-float"
+            }
+          >
             <Image
               src={image.src}
               alt={image.alt}

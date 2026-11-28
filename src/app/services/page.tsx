@@ -13,7 +13,7 @@ import { cn, pageMetadata } from "@/lib/utils";
 export const metadata = pageMetadata({
   title: "Services",
   description:
-    "Explore Parenting to Peace, Relationship Growth, and Substance Use & Sobriety Coaching — practical guidance and encouragement from The Merry Battles Method.",
+    "Explore Parenting to Peace, Personal Growth & Life Transitions, and Substance Use & Sobriety Coaching — practical guidance and encouragement from The Merry Battles Method.",
   path: "/services",
   image: images.servicesHero.src,
 });

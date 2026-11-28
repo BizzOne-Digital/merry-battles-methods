@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Handshake, HeartHandshake, Link2, Sprout } from "lucide-react";
+import { ArrowRight, Handshake, Heart, HeartHandshake, Lock, Wrench } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 import SectionHeading from "@/components/ui/SectionHeading";
 import Reveal from "@/components/ui/Reveal";
@@ -14,7 +14,7 @@ import { services } from "@/data/services";
 import { pageMetadata } from "@/lib/utils";
 
 export const metadata = pageMetadata({
-  title: "About Merry Battles",
+  title: "Meet Merry Battles",
   description:
     "Meet Merry Battles — clinical social worker, Certified Advanced Alcohol and Drug Counselor, and founder of The Merry Battles Method, with 20+ years of experience and a personal journey in recovery.",
   path: "/about",
@@ -22,21 +22,23 @@ export const metadata = pageMetadata({
 });
 
 const values = [
-  { icon: HeartHandshake, title: "Compassion", text: "Meeting every person with patience, kindness, and without judgment." },
-  { icon: Sprout, title: "Growth", text: "Believing that real, positive change is possible in every season of life." },
-  { icon: Handshake, title: "Accountability", text: "Offering steady encouragement that helps good intentions become habits." },
-  { icon: Link2, title: "Connection", text: "Strengthening the relationships that matter most — at home and beyond." },
+  { icon: Heart, title: "Caring", text: "Genuinely invested in your well-being, your goals, and your progress." },
+  { icon: HeartHandshake, title: "Compassionate", text: "Meeting every person with patience, kindness, and without judgment." },
+  { icon: Lock, title: "Confidential", text: "A safe, private space where you can speak openly and honestly." },
+  { icon: Wrench, title: "Practical", text: "Real-world tools and clear steps you can use in everyday life." },
+  { icon: Handshake, title: "Accountability-Focused", text: "Steady encouragement that helps good intentions become lasting habits." },
 ];
 
 export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Us"
+        eyebrow="Meet Merry"
         title="Meet Merry Battles"
         highlight="Founder of the Method"
-        description="Professional experience, personal insight, and a passion for helping people navigate life's everyday battles."
-        image={images.aboutHero}
+        description="Clinical social worker, Certified Advanced Alcohol and Drug Counselor, and founder of The Merry Battles Method — bringing together more than two decades of professional experience and a personal journey in recovery."
+        image={{ src: founder.photo ?? images.aboutHero.src, alt: `Portrait of ${founder.name}, founder of The Merry Battles Method` }}
+        portrait={Boolean(founder.photo)}
       />
 
       {/* Founder story */}
@@ -115,9 +117,9 @@ export default function AboutPage() {
       <section className="bg-gradient-to-b from-cream to-blush py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <SectionHeading eyebrow="What guides us" title="Our Core Values" />
+            <SectionHeading eyebrow="What guides us" title="My Five Guiding Principles" />
           </Reveal>
-          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
             {values.map(({ icon: Icon, title, text }, i) => (
               <Reveal as="li" key={title} delay={i * 100} className="rounded-[2rem] bg-white p-8 text-center shadow-soft">
                 <span className="mx-auto grid size-16 place-items-center rounded-full bg-lavender text-plum">

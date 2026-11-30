@@ -9,7 +9,8 @@ export type Service = {
   intro: string;
   highlights: string[];
   note?: string;
-  image: { src: string; alt: string };
+  /** `position` = CSS object-position for cropping (e.g. "center 25%"). */
+  image: { src: string; alt: string; position?: string };
 };
 
 export const services: Service[] = [
@@ -67,6 +68,6 @@ export const services: Service[] = [
     ],
     note:
       "This is coaching and encouragement — not medical treatment, therapy, or a substitute for professional addiction care. If you are in crisis or need medical support, please contact a licensed provider or emergency services.",
-    image: { src: "/images/sobriety.webp", alt: "Woman relaxing with a book and tea in a calm, sunlit room" },
+    image: { src: "/images/sobriety-man-outdoors.webp", alt: "Smiling man sitting outdoors in tall golden grass", position: "center 30%" },
   },
 ];

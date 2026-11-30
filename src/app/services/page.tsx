@@ -64,6 +64,7 @@ export default function ServicesPage() {
                     )}
                   >
                     <Image
+                      style={{ objectPosition: s.image.position }}
                       src={s.image.src}
                       alt={s.image.alt}
                       fill

@@ -34,7 +34,7 @@ export const faqs: FAQ[] = [
   {
     question: "Is coaching the same as therapy?",
     answer:
-      "No. Coaching offers guidance, encouragement, and accountability. It is not therapy, medical treatment, or a substitute for professional addiction care. If you need clinical or medical support, please reach out to a licensed provider.",
+      "No. The Merry Battles Method offers coaching only. Although Merry's background includes clinical social work and addiction counseling, her services here are coaching — guidance, encouragement, and accountability. Coaching is not therapy, medical treatment, or a substitute for professional addiction care. If you need clinical or medical support, please reach out to a licensed provider.",
   },
   {
     question: "How do I get started?",
@@ -49,7 +49,7 @@ export const faqs: FAQ[] = [
   {
     question: "Who is Merry Battles?",
     answer:
-      "Merry Battles is a clinical social worker and Certified Advanced Alcohol and Drug Counselor with more than two decades of experience helping individuals and families. Her commitment is also personal — she has experienced her own journey of recovery and personal growth.",
+      "Merry Battles is a coach and the founder of The Merry Battles Method. Her coaching draws on more than two decades of experience as a clinical social worker and Certified Advanced Alcohol and Drug Counselor, helping individuals and families. Her commitment is also personal — she has experienced her own journey of recovery and personal growth.",
   },
   {
     question: "How much do your services cost?",

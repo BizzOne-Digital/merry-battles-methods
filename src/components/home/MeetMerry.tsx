@@ -23,7 +23,7 @@ export function FounderCard() {
           )}
         </div>
         <p className="relative mt-8 font-serif text-4xl font-semibold">{founder.name}</p>
-        <p className="relative mt-1 text-sm uppercase tracking-[0.2em] text-lavender">Founder</p>
+        <p className="relative mt-1 text-sm uppercase tracking-[0.2em] text-lavender">Founder &amp; Coach</p>
         <ul className="relative mt-8 space-y-3 text-left text-[15px]">
           {founder.credentials.map((c, i) => {
             const Icon = credentialIcons[i % credentialIcons.length];

@@ -8,7 +8,7 @@ const pillars = [
   {
     icon: GraduationCap,
     title: "Professional Experience",
-    text: "More than two decades as a clinical social worker and Certified Advanced Alcohol and Drug Counselor, supporting people through difficult circumstances and major transitions.",
+    text: "A coaching approach built on more than two decades of experience in clinical social work and alcohol and drug counseling, supporting people through difficult circumstances and major transitions.",
   },
   {
     icon: HeartHandshake,

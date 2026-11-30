@@ -56,10 +56,10 @@ export default function Hero() {
               <Image src={founder.photo ?? "/images/logo.png"} alt="" fill sizes="72px" className="object-cover" />
             </span>
             <span className="min-w-0">
-              <span className="block font-serif text-xl font-semibold leading-tight text-plum">Merry Battles, Founder</span>
+              <span className="block font-serif text-xl font-semibold leading-tight text-plum">Merry Battles, Founder &amp; Coach</span>
               <span className="mt-0.5 flex items-center gap-1.5 text-[13px] text-charcoal/70">
                 <BadgeCheck aria-hidden className="size-4 shrink-0 text-olive" />
-                Clinical Social Worker · CAADC · 20+ years
+                Coach · 20+ years in social work &amp; addiction counseling
               </span>
             </span>
           </a>

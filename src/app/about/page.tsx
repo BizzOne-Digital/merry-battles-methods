@@ -16,7 +16,7 @@ import { pageMetadata } from "@/lib/utils";
 export const metadata = pageMetadata({
   title: "Meet Merry Battles",
   description:
-    "Meet Merry Battles — clinical social worker, Certified Advanced Alcohol and Drug Counselor, and founder of The Merry Battles Method, with 20+ years of experience and a personal journey in recovery.",
+    "Meet Merry Battles — coach and founder of The Merry Battles Method, drawing on a background in clinical social work and addiction counseling, 20+ years of experience, and a personal journey in recovery.",
   path: "/about",
   image: images.aboutHero.src,
 });
@@ -36,7 +36,7 @@ export default function AboutPage() {
         eyebrow="Meet Merry"
         title="Meet Merry Battles"
         highlight="Founder of the Method"
-        description="Clinical social worker, Certified Advanced Alcohol and Drug Counselor, and founder of The Merry Battles Method — bringing together more than two decades of professional experience and a personal journey in recovery."
+        description="Coach and founder of The Merry Battles Method — drawing on more than two decades of experience in clinical social work and addiction counseling, along with a personal journey in recovery."
         image={{ src: founder.photo ?? images.aboutHero.src, alt: `Portrait of ${founder.name}, founder of The Merry Battles Method` }}
         portrait={Boolean(founder.photo)}
       />
@@ -151,6 +151,7 @@ export default function AboutPage() {
           <Reveal delay={120} className="order-1 lg:order-2">
             <div className="group relative aspect-[5/4] overflow-hidden rounded-[3rem] rounded-tr-[7rem] shadow-float">
               <Image
+                style={{ objectPosition: "center 25%" }}
                 src={images.aboutSupport.src}
                 alt={images.aboutSupport.alt}
                 fill

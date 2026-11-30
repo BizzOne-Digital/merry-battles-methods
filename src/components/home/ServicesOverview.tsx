@@ -26,6 +26,7 @@ export default function ServicesOverview() {
               <article className="group flex h-full flex-col overflow-hidden rounded-[2rem] bg-white shadow-soft ring-1 ring-plum/5 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-float">
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <Image
+                    style={{ objectPosition: s.image.position }}
                     src={s.image.src}
                     alt={s.image.alt}
                     fill

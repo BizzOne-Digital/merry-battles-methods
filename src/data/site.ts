@@ -27,7 +27,8 @@ export const founder = {
   /** Add a headshot path (e.g. "/images/merry.webp") to show a photo instead of the logo card. */
   photo: "/images/merry-battles.webp" as string | null,
   credentials: [
-    "Clinical Social Worker",
+    "Founder & Coach",
+    "Background in clinical social work",
     "Certified Advanced Alcohol & Drug Counselor",
     "20+ years helping individuals & families",
     "Personal journey in recovery",
@@ -87,9 +88,9 @@ export const images = {
   accentFlower: { src: "/images/accent-flower.webp", alt: "Watercolor sprig of lavender" },
   cta: { src: "/images/nature-cta.webp", alt: "Soft rolling hills and wildflowers at sunset" },
   aboutHero: { src: "/images/about.webp", alt: "Woman standing on a hillside path with her hand on her heart, smiling at the sunrise" },
-  aboutSupport: { src: "/images/about-support.webp", alt: "Mother and daughter smiling at each other at home" },
-  servicesHero: { src: "/images/services.webp", alt: "Woman relaxing in a bright, calm room with tea and lavender" },
-  faqHero: { src: "/images/faq.webp", alt: "Woman writing in a journal while sitting in a flower meadow" },
+  aboutSupport: { src: "/images/mother-daughter-hug.webp", alt: "Mother and daughter sharing a warm hug outdoors" },
+  servicesHero: { src: "/images/services-reading.webp", alt: "Smiling woman reading a book in a bright, plant-filled space" },
+  faqHero: { src: "/images/faq-journaling.webp", alt: "Woman writing in a journal while sitting outdoors under a tree" },
   contactHero: { src: "/images/woodland-path.webp", alt: "Sunlit woodland path lined with lavender" },
   // Extra images available for future use:
   coachingSession: { src: "/images/coaching-session.webp", alt: "Supportive conversation in a bright, comfortable living room" },
